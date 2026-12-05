@@ -2,6 +2,8 @@
 
 ## How this was built
 
+https://avianv1.streamlit.app/
+
 This repository ships as a single commit. The development history is kept
 privately, because it contains real LinkedIn data that cannot be published.
 
